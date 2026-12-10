@@ -102,4 +102,3 @@ It focuses on **Prevention, not just Detection** - stopping fraud before money i
 6. **Prediction:** New transaction -> Model predicts -> Risk Score -> Safe / Fraud Result
 7. **Alert System:** If fraud, show Red Alert with reason
 
-### System Flow:
